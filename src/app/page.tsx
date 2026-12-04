@@ -1,6 +1,7 @@
 import { Twitter } from "lucide-react";
 import { Linkedin } from "lucide-react";
 import Link from "next/link";
+import { PostTabs } from "@/components/PostTabs";
 
 const Home = () => {
   return (
@@ -14,116 +15,140 @@ const Home = () => {
       <main className="max-w-3xl mx-auto">
         <h1 className="text-2xl font-bold mb-4">{`Hello There.`}</h1>
 
-        <ul className="list-disc pl-5 space-y-2">
+        <PostTabs
+          tabs={[
+            {
+              key: "technical",
+              label: "Technical",
+              content: (
+                <ul className="list-disc pl-5 space-y-2">
+                  <ListItem
+                    href="https://lab.agentsmyth.com/notes/engineering-2-where-the-model-stops"
+                    subItems={[
+                      {
+                        href: "https://lab.agentsmyth.com/methodology/generative-ui-v1",
+                        children: (
+                          <>
+                            <span className="text-gray-500">Part 2:</span> What the
+                            model may decide
+                          </>
+                        ),
+                      },
+                      {
+                        href: "https://lab.agentsmyth.com/methodology/generative-ui-v1-worked-examples",
+                        children: (
+                          <>
+                            <span className="text-gray-500">Part 3:</span> What the
+                            screen shows, and who wrote it
+                          </>
+                        ),
+                      },
+                    ]}
+                  >
+                    <span className="text-gray-500">Nov 23, 2026:</span>{" "}
+                    Where the <span className="text-yellow-200">Model</span> Stops{" "}
+                    <span className="text-gray-500">(3 parts)</span>
+                  </ListItem>
+                  <ListItem href="./post/instinctIntent">
+                    <span className="text-gray-500">Oct 20, 2026:</span>{" "}
+                    Why <span className="text-yellow-200">Instinct</span> Is Worth as Much as Snap
+                  </ListItem>
+                  <ListItem href="./post/accessIsExpensive">
+                    <span className="text-gray-500">Oct 15, 2026:</span>{" "}
+                    When Creation Gets Cheap, <span className="text-yellow-200">Access</span> Gets
+                    Expensive
+                  </ListItem>
+                  <ListItem href="./post/forwardDeployed">
+                    <span className="text-gray-500">Oct 1, 2026:</span>{" "}
+                    Why Everyone Is Hiring <span className="text-yellow-200">Forward-Deployed</span>{" "}
+                    Engineers
+                  </ListItem>
+                  <ListItem href="./post/generativeUI">
+                    <span className="text-gray-500">Apr 11, 2026:</span>{" "}
+                    Why <span className="text-yellow-200">Generative UI</span> Isn&apos;t Ubiquitous
+                  </ListItem>
+                  <ListItem href="./post/thereIsNoMoat">
+                    <span className="text-gray-500">Mar 22, 2025:</span>{" "}
+                    There Is No <span className="text-yellow-200">Moat!</span>
+                  </ListItem>
+                  <ListItem href="./post/problemRLHF">
+                    <span className="text-gray-500">Feb 17, 2025:</span>{" "}
+                    One BIG problem with RLHF/Human Labeling
+                  </ListItem>
+                  <ListItem href="./post/subtitler">
+                    <span className="text-gray-500">Feb 11, 2025:</span>{" "}
+                    Auto-subtitler and Universal Speech{" "}
+                    <span className="text-yellow-200">Model</span>
+                  </ListItem>
+                  <ListItem href="https://youtu.be/7i37SSc14Dg?si=FMSfpUUihhNpIB5D">
+                    <span className="text-gray-500">Feb 17, 2025:</span>{" "}
+                    [YT]: Everything is an AI Agent... or is it?
+                  </ListItem>
+                  <ListItem href="./post/whyIsJavascriptSingleThreaded">
+                    <span className="text-gray-500">Feb 12, 2025:</span>{" "}
+                    Why is JavaScript single threaded? (Go is multi-threaded)
+                  </ListItem>
+                  <ListItem href="https://www.youtube.com/watch?v=5dmiGyppRGw">
+                    <span className="text-gray-500">Feb 17, 2025:</span>{" "}
+                    [YT]: Game-Based Eval of ChatGPT o1-preview | Strawberry | Q*
+                  </ListItem>
+                </ul>
+              ),
+            },
+            {
+              key: "non-technical",
+              label: "Non-technical",
+              content: (
+                <ul className="list-disc pl-5 space-y-2">
+                  <ListItem href="./post/adviceAt18">
+                    <span className="text-gray-500">Dec 4, 2026:</span>{" "}
+                    Practical <span className="text-yellow-200">advice</span> for myself at 18
+                  </ListItem>
+                  <ListItem href="./post/churchShapedHole">
+                    <span className="text-gray-500">Aug 11, 2026:</span>{" "}
+                    A <span className="text-yellow-200">Church</span> Shaped Hole
+                  </ListItem>
+                  <ListItem href="./post/techInversion">
+                    <span className="text-gray-500">Jul 17, 2026:</span>{" "}
+                    Tech <span className="text-yellow-200">inversion</span> and no-grad-left-behind
+                  </ListItem>
+                  <ListItem href="./post/whatIsYourMission">
+                    <span className="text-gray-500">Jul 6, 2026:</span>{" "}
+                    What Is Your <span className="text-yellow-200">Mission</span>?
+                  </ListItem>
+                  <ListItem href="./post/allegiance">
+                    <span className="text-gray-500">Jun 20, 2026:</span>{" "}
+                    To Whom Does Your <span className="text-yellow-200">Allegiance</span> Lie?
+                  </ListItem>
+                  <ListItem href="./post/thoughtLeadershipVsAccomplishment">
+                    <span className="text-gray-500">Jun 10, 2026:</span>{" "}
+                    <span className="text-yellow-200">Thought leadership</span> and accomplishment are not
+                    the same thing
+                  </ListItem>
+                  <ListItem href="./post/peptidesSupplyChains">
+                    <span className="text-gray-500">May 23, 2026:</span>{" "}
+                    <span className="text-yellow-200">Peptides</span>, supply chains &amp; Altered Carbon
+                  </ListItem>
+                  <ListItem href="./post/inspirations">
+                    <span className="text-gray-500">Mar 8, 2025:</span>{" "}
+                    I owe my love of programming to these things
+                  </ListItem>
+                  <ListItem href="https://www.youtube.com/watch?v=_y77s1gH0Eg">
+                    <span className="text-gray-500">Feb 17, 2025:</span>{" "}
+                    [YT]: I no longer welcome AI replacing me, I fear it
+                  </ListItem>
+                  <ListItem href="./post/deadInternet">
+                    <span className="text-gray-500">Feb 12, 2025:</span>{" "}
+                    <span className="text-yellow-200">Dead</span> internet theory is
+                    dead!
+                  </ListItem>
+                </ul>
+              ),
+            },
+          ]}
+        />
+        {/* unpublished drafts:
           <ListItem
-            href="https://lab.agentsmyth.com/notes/engineering-2-where-the-model-stops"
-            subItems={[
-              {
-                href: "https://lab.agentsmyth.com/methodology/generative-ui-v1",
-                children: (
-                  <>
-                    <span className="text-gray-500">Part 2:</span> What the
-                    model may decide
-                  </>
-                ),
-              },
-              {
-                href: "https://lab.agentsmyth.com/methodology/generative-ui-v1-worked-examples",
-                children: (
-                  <>
-                    <span className="text-gray-500">Part 3:</span> What the
-                    screen shows, and who wrote it
-                  </>
-                ),
-              },
-            ]}
-          >
-            <span className="text-gray-500">Nov 23, 2026:</span>{" "}
-            Where the <span className="text-yellow-200">Model</span> Stops{" "}
-            <span className="text-gray-500">(3 parts)</span>
-          </ListItem>
-          <ListItem href="./post/instinctIntent">
-            <span className="text-gray-500">Oct 20, 2026:</span>{" "}
-            Why <span className="text-yellow-200">Instinct</span> Is Worth as Much as Snap
-          </ListItem>
-          <ListItem href="./post/accessIsExpensive">
-            <span className="text-gray-500">Oct 15, 2026:</span>{" "}
-            When Creation Gets Cheap, <span className="text-yellow-200">Access</span> Gets
-            Expensive
-          </ListItem>
-          <ListItem href="./post/forwardDeployed">
-            <span className="text-gray-500">Oct 1, 2026:</span>{" "}
-            Why Everyone Is Hiring <span className="text-yellow-200">Forward-Deployed</span>{" "}
-            Engineers
-          </ListItem>
-          <ListItem href="./post/churchShapedHole">
-            <span className="text-gray-500">Aug 11, 2026:</span>{" "}
-            A <span className="text-yellow-200">Church</span> Shaped Hole
-          </ListItem>
-          <ListItem href="./post/techInversion">
-            <span className="text-gray-500">Jul 17, 2026:</span>{" "}
-            Tech <span className="text-yellow-200">inversion</span> and no-grad-left-behind
-          </ListItem>
-          <ListItem href="./post/whatIsYourMission">
-            <span className="text-gray-500">Jul 6, 2026:</span>{" "}
-            What Is Your <span className="text-yellow-200">Mission</span>?
-          </ListItem>
-          <ListItem href="./post/allegiance">
-            <span className="text-gray-500">Jun 20, 2026:</span>{" "}
-            To Whom Does Your <span className="text-yellow-200">Allegiance</span> Lie?
-          </ListItem>
-          <ListItem href="./post/thoughtLeadershipVsAccomplishment">
-            <span className="text-gray-500">Jun 10, 2026:</span>{" "}
-            <span className="text-yellow-200">Thought leadership</span> and accomplishment are not
-            the same thing
-          </ListItem>
-          <ListItem href="./post/peptidesSupplyChains">
-            <span className="text-gray-500">May 23, 2026:</span>{" "}
-            <span className="text-yellow-200">Peptides</span>, supply chains &amp; Altered Carbon
-          </ListItem>
-          <ListItem href="./post/generativeUI">
-            <span className="text-gray-500">Apr 11, 2026:</span>{" "}
-            Why <span className="text-yellow-200">Generative UI</span> Isn&apos;t Ubiquitous
-          </ListItem>
-          <ListItem href="./post/thereIsNoMoat">
-            <span className="text-gray-500">Mar 22, 2025:</span>{" "}
-            There Is No <span className="text-yellow-200">Moat!</span>
-          </ListItem>
-          <ListItem href="./post/inspirations">
-            <span className="text-gray-500">Mar 8, 2025:</span>{" "}
-            I owe my love of programming to these things
-          </ListItem>
-          <ListItem href="./post/problemRLHF">
-            <span className="text-gray-500">Feb 17, 2025:</span>{" "}
-            One BIG problem with RLHF/Human Labeling
-          </ListItem>
-          <ListItem href="./post/subtitler">
-            <span className="text-gray-500">Feb 11, 2025:</span>{" "}
-            Auto-subtitler and Universal Speech{" "}
-            <span className="text-yellow-200">Model</span>
-          </ListItem>
-          <ListItem href="https://youtu.be/7i37SSc14Dg?si=FMSfpUUihhNpIB5D">
-            <span className="text-gray-500">Feb 17, 2025:</span>{" "}
-            [YT]: Everything is an AI Agent... or is it?
-          </ListItem>
-          <ListItem href="https://www.youtube.com/watch?v=_y77s1gH0Eg">
-            <span className="text-gray-500">Feb 17, 2025:</span>{" "}
-            [YT]: I no longer welcome AI replacing me, I fear it
-          </ListItem>
-          <ListItem href="./post/deadInternet">
-            <span className="text-gray-500">Feb 12, 2025:</span>{" "}
-            <span className="text-yellow-200">Dead</span> internet theory is
-            dead!
-          </ListItem>
-          <ListItem href="./post/whyIsJavascriptSingleThreaded">
-            <span className="text-gray-500">Feb 12, 2025:</span>{" "}
-            Why is JavaScript single threaded? (Go is multi-threaded)
-          </ListItem>
-          <ListItem href="https://www.youtube.com/watch?v=5dmiGyppRGw">
-            <span className="text-gray-500">Feb 17, 2025:</span>{" "}
-            [YT]: Game-Based Eval of ChatGPT o1-preview | Strawberry | Q*
-          </ListItem>
-          {/*<ListItem
             href="./posts/introToGenerics"
           >
             Intro to <span className="text-yellow-200">Generics</span> with Type-Level-Typescript
@@ -138,8 +163,9 @@ const Home = () => {
             href="./posts/turnNextIntoCra"
           >
             Turning NextJS into CRA
-          </ListItem> */}
-          <br />
+          </ListItem> 
+        */}
+        <ul className="list-disc pl-5 mt-6">
           <li> Under (Re)Construction </li>
         </ul>
       </main>
