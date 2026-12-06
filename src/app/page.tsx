@@ -100,6 +100,10 @@ const Home = () => {
               label: "Non-technical",
               content: (
                 <ul className="list-disc pl-5 space-y-2">
+                  <ListItem href="./post/whenThinkingBecomesOptional">
+                    <span className="text-gray-500">Dec 6, 2026:</span>{" "}
+                    When <span className="text-yellow-200">Thinking</span> Becomes Optional
+                  </ListItem>
                   <ListItem href="./post/adviceAt18">
                     <span className="text-gray-500">Dec 4, 2026:</span>{" "}
                     Practical <span className="text-yellow-200">advice</span> for myself at 18
