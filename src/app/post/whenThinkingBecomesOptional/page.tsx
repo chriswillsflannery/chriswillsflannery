@@ -1,4 +1,11 @@
+import Image from "next/image";
 import { HL } from "@/components/HorizontalLine";
+import { Painting } from "@/components/essayFigures";
+import {
+  EntryLevelGap,
+  LearningVsPerformance,
+  PracticeVersusExam,
+} from "@/components/thinkingOptionalGraphics";
 
 const Ext = ({
   href,
@@ -21,6 +28,26 @@ export default function WhenThinkingBecomesOptional() {
   return (
     <>
       <main>
+        <figure className="my-4">
+          <Image
+            src="/thinkingOptional/wright-air-pump.jpg"
+            alt="A family watching a scientist demonstrate an air pump by candlelight"
+            width={1920}
+            height={1080}
+            priority
+            style={{ width: "100%", height: "auto" }}
+          />
+          <figcaption className="mt-2 text-sm text-neutral-500">
+            <a
+              href="https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Joseph Wright of Derby,{" "}
+              <em>An Experiment on a Bird in the Air Pump</em>, 1768
+            </a>
+          </figcaption>
+        </figure>
         <h1>{"When Thinking Becomes Optional"}</h1>
         <HL />
         <article>
@@ -42,6 +69,14 @@ export default function WhenThinkingBecomesOptional() {
               "In 2020, being a programmer was an entire identity. People ascribed this style to themselves. They used it to shape their friend groups, their Friday nights, their t-shirts, their bumper stickers. You could spend hours on Reddit arguing with a complete stranger about the benefits of TypeScript over JavaScript, and there was a reasonably good chance that both of you were having fun doing it. There was a lot of intellectual pride in being a good coder, and I think we afforded particularly good programmers some intellectual credibility outside of computer science as well. If somebody had spent 6 months working through difficult algorithm problems, I'd have made a reasonably good bet that they could find their way around some other difficult subject as well."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/eniac.jpg"
+            width={1600}
+            height={1098}
+            alt="Two women programming the ENIAC computer by setting switches and cables"
+            caption="Two of the ENIAC programmers preparing the computer for its public demonstration, 1946. U.S. Army photo"
+            href="https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"
+          />
           <p>
             {
               "Knowing how to program also gave you, in some sense, the keys to the kingdom. Almost anybody who wanted to do anything sufficiently interesting on the internet needed somebody with your knowledge."
@@ -65,6 +100,14 @@ export default function WhenThinkingBecomesOptional() {
               "Let's imagine that you are 16 years old and you decide you want to learn how to skateboard. Over the next few years, you spend hundreds of hours at skateparks. You develop friendships with people from families very different from your own. You fall a lot. You break a bone. Maybe you become considerably less afraid of falling. Maybe one of your trips to the hospital gives you some exposure to the world of medicine which you find unexpectedly interesting. You experience the extraordinary feeling of finally landing a trick you've been trying to land for 3 months."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/bruegel-childrens-games.jpg"
+            width={1600}
+            height={1162}
+            alt="A town square crowded with children playing dozens of different games"
+            caption="Pieter Bruegel the Elder, Children’s Games, 1560"
+            href="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg"
+          />
           <p>
             {
               "Maybe you get a girlfriend, and perhaps one of the consequences of having a girlfriend at 16 is that you learn something about empathy and sacrifice, about how another family operates, about the sorts of things that make people feel loved a few years earlier than some of your peers do."
@@ -95,6 +138,14 @@ export default function WhenThinkingBecomesOptional() {
               "I imagine a person who has spent 30 years cutting hair sees people's faces differently than I do. Someone who has spent 20 years working on cars probably hears things in the sound of an engine that I don't. And I'd be curious to know how much of what we ordinarily attribute to somebody's personality, their particular tastes, their habits of thought, and the sorts of things they notice about the world can be accounted for by the practical demands of whatever they have spent thousands of hours doing."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/wright-blacksmiths-shop.jpg"
+            width={1600}
+            height={2040}
+            alt="Blacksmiths working a glowing bar of iron at night while others look on"
+            caption="Joseph Wright of Derby, The Blacksmith’s Shop, 1771"
+            href="https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_The_Blacksmith%27s_Shop_-_Google_Art_Project.jpg"
+          />
           <p>
             {
               "I've previously written about how the acquisition of knowledge expands the number of associations your mind is capable of making. Every book you read, every piece of music hardware you disassemble and reassemble, every camera technique you learn gives you something with which to interpret an experience you haven't had yet. And you can't necessarily anticipate which of those things will be useful, or in what context they'll be useful at the time you're learning them."
@@ -133,6 +184,14 @@ export default function WhenThinkingBecomesOptional() {
               "There is, after all, a long history of humans developing increasingly sophisticated tools for doing things which previously required quite specialized knowledge. I can write a relatively complicated piece of software without having a particularly good understanding of, let's say, the electrical circuitry of the computer I'm writing it on. That fact didn't prevent me from developing the intellectual habits I've described."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/jacquard-woven-portrait.jpg"
+            width={1600}
+            height={2416}
+            alt="A portrait of Joseph Marie Jacquard woven in silk"
+            caption="Portrait of Joseph Marie Jacquard, woven in silk on a Jacquard loom from punched cards, 1839"
+            href="https://commons.wikimedia.org/wiki/File:Jacquard_Joseph_Marie_woven_silk.jpg"
+          />
           <p>
             {
               "Somebody who learned to program several decades before me might look at the ease with which I acquired certain technical capabilities and feel similarly ambivalent about it."
@@ -164,6 +223,14 @@ export default function WhenThinkingBecomesOptional() {
               "One of the most important things the instructors at my coding bootcamp instilled in my cohort in 2019 was an appreciation for the experience of hitting a wall or a block. There would be some problem you were trying to solve, you'd try various approaches to solving it, none of them would work, and you'd find yourself at a point where you really didn't know what else you could possibly do. That was a particularly important moment in the learning process. The instructors wanted us to recognize it for what it was and to keep going."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/durer-melencolia.jpg"
+            width={1600}
+            height={2026}
+            alt="A winged figure sits brooding among unused tools of geometry and craft"
+            caption="Albrecht Dürer, Melencolia I, 1514"
+            href="https://commons.wikimedia.org/wiki/File:Melencolia_I_MET_DP815744.jpg"
+          />
           <p>
             {
               "Educational psychologists have long distinguished between learning something and performing well at a task while you're learning it. In a "
@@ -175,6 +242,7 @@ export default function WhenThinkingBecomesOptional() {
               ", Nicholas Soderstrom and Robert Bjork describe how certain changes to the way we practice can make us perform worse in the moment and retain more of what we've learned in the long run. Think about trying to recall something from memory versus rereading it in a textbook. The former might be considerably more frustrating, but it can be better for your memory of the material."
             }
           </p>
+          <LearningVsPerformance />
           <p>
             {
               "I think there is a distinction between having the tenacity to push through a difficult intellectual problem and understanding why it's worth doing so. The latter is especially important because it allows you to make decisions about your own learning."
@@ -204,6 +272,7 @@ export default function WhenThinkingBecomesOptional() {
               " involving nearly 1,000 high school math students. Those given access to a conventional GPT-4 chatbot scored 48% higher on practice problems than the students working without AI. When they subsequently sat for an exam without AI, they scored 17% lower than the students who'd never had it. A third group used a version of GPT-4 designed to give students hints instead of revealing solutions, and those students did about as well on the exam as the group working without AI. The researchers also found that students didn't generally recognize how copying the answers had affected their learning."
             }
           </p>
+          <PracticeVersusExam />
           <p>
             {
               "But there are also circumstances in which I want to experience the process of having arrived at that explanation myself. I'm interested in developing my own capacity to make those sorts of connections, independently of my ability to obtain them from a machine. In writing this essay, for example, I've spent a considerable amount of time with a physical notebook, responding to questions about this subject. One of the things I've noticed is that some of my most interesting observations have come at the end of a page of fairly uninteresting ones. I didn't know what my position on something was when I started writing about it, and in some cases I didn't know what the most interesting question was until I'd spent some time trying to answer a different one."
@@ -282,6 +351,7 @@ export default function WhenThinkingBecomesOptional() {
               ", Stanford researchers found that employment among US workers aged 22 to 25 in highly AI-exposed occupations was 19% below where it would have been had it grown at the same rate as employment among their peers in less-exposed occupations. They didn't find a comparable gap among experienced workers, and they were careful not to attribute the entire difference to AI. I wonder what the implications would be if this pattern persisted for another 5 or 10 years, given that many of the experienced people companies will need then are the inexperienced people they're hiring, or choosing not to hire, today."
             }
           </p>
+          <EntryLevelGap />
           <p>
             {
               "Of course, AI may also make it much easier to train the people companies do hire. A "
@@ -347,6 +417,14 @@ export default function WhenThinkingBecomesOptional() {
               "Think about the difference between growing up in a house where your parents read books, argue about ideas at the dinner table, take an active interest in what you're learning, and encourage you to understand things for yourself, versus growing up in a household where none of those things are particularly important."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/chardin-young-schoolmistress.jpg"
+            width={1280}
+            height={1190}
+            alt="A young woman teaching a small child to read"
+            caption="Jean-Siméon Chardin, The Young Schoolmistress, c. 1737"
+            href="https://commons.wikimedia.org/wiki/File:Chardin_-_The_Young_Schoolmistress,_about_1737.jpg"
+          />
           <p>
             {
               "The French sociologist Pierre Bourdieu wrote in 1986 about something he called "
@@ -426,6 +504,14 @@ export default function WhenThinkingBecomesOptional() {
               "I would like them to have enough experiences of that kind that, as an adult, they can make an informed decision about which things in their lives are actually worth doing the long way. And I would fully expect many of those things to be different from the things I personally found worth doing the long way."
             }
           </p>
+          <Painting
+            src="/thinkingOptional/friedrich-wanderer.jpg"
+            width={1600}
+            height={2050}
+            alt="A man standing on a rocky summit, looking out over a sea of fog"
+            caption="Caspar David Friedrich, Wanderer above the Sea of Fog, c. 1817"
+            href="https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+          />
           <p>
             {
               "It's possible that my own interest in intellectual development would have taken some entirely different form had I grown up with access to generative AI. I might have built some fairly ambitious piece of software as a teenager, or explored some area of science I couldn't otherwise have understood, or found my way into a profession that I didn't even know existed. But I'm also aware of how extraordinarily tempting it would have been, at various points in particularly my teenage years to use those technologies to avoid thinking about things I found difficult. I know this because I had a tendency to do it with the comparatively primitive technologies that were available to me. There are books like, I remember in particular The Odyssey, which I was assigned in school, which I read the SparkNotes for. I got the grade and promptly forgot everything I supposedly learned."
