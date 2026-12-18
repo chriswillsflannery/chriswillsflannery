@@ -4,7 +4,7 @@ These rules sit on top of the humanizer rules in [upstream/humanizer.md](upstrea
 
 ## Voice sample
 
-This is the writing sample the upstream Voice section refers to. Match its sentence length, word choice, punctuation, openings, and transitions. It is direct, mostly second person, and conversational: long sentences broken up with commas, short plain sentences for emphasis ("Soon, that won't be the case."), casual connectors ("trust me", "Also,", "It turns out"), and a question to end a paragraph. The sample does not override §27 to §30.
+This is the writing sample the upstream Voice section refers to. Match its sentence length, word choice, punctuation, openings, and transitions. It is direct, mostly second person, and conversational: long sentences broken up with commas, short plain sentences for emphasis ("Soon, that won't be the case."), casual connectors ("trust me", "Also,", "It turns out"), and a question to end a paragraph. The sample does not override §27 onward.
 
 From [Practical advice for myself at 18](/post/adviceAt18):
 
@@ -73,3 +73,114 @@ From [Practical advice for myself at 18](/post/adviceAt18):
 > We moved the checks into CI and review time dropped by half.
 
 Rules 29 and 30 come from [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) (MIT).
+
+## H. General prose and editing
+
+### 31. Emojis
+
+**Watch for:** any emoji, anywhere, including functional ones like the thread spool (🧵), pointing hands, check marks, or arrows
+
+**Problem:** No emojis. Zero, in any piece of writing, including the ones that seem to do a job like marking a thread or a list item. Use words.
+
+**Before:**
+> Three things I learned shipping this 🧵👇
+
+**After:**
+> Three things I learned shipping this:
+
+### 32. "The bigger shift" and "the question becomes"
+
+**Watch for:** "the bigger shift", "the real shift", "the question becomes", "so the question becomes"
+
+**Problem:** Both are banned transition crutches. They announce that a point is coming instead of making it. Cut the phrase and state the shift or the question directly.
+
+**Before:**
+> Models can now write most of the code. The bigger shift is that review is now the bottleneck.
+
+**After:**
+> Models can now write most of the code, so review is the bottleneck.
+
+**Before:**
+> If anyone can generate a working app, the question becomes who decides what to build.
+
+**After:**
+> If anyone can generate a working app, who decides what to build?
+
+### 33. Short sentence, then long sentence
+
+**Watch for:** a clipped first sentence followed by a long second sentence that explains it ("It's simple. Every team that ships fast has...")
+
+**Problem:** The short-then-long cadence is classic LLM-speak. The first sentence is a setup and the second does the real work. Write one natural run-on sentence instead.
+
+**Before:**
+> It's not about speed. The teams that win are the ones that can tell which of the hundred things they could build actually matters to the people paying them.
+
+**After:**
+> The teams that win aren't the fastest ones, they're the ones that can tell which of the hundred things they could build actually matters to the people paying them.
+
+### 34. Lowercase "i"
+
+**Watch for:** "i" written in lowercase as the first-person pronoun
+
+**Problem:** Always capitalize "I", even in casual replies or quick posts.
+
+**Before:**
+> honestly i think this is underrated
+
+**After:**
+> honestly I think this is underrated
+
+### 35. Polishing my own drafts
+
+**Watch for:** an edit to a draft I wrote that rewrites sentences that were already fine: smoothing casual shorthand, swapping my words for more formal ones, tightening rhythm for its own sake
+
+**Problem:** When revising text I wrote myself, only fix real issues: logic, clarity, typos. Don't smooth it into slick, polished prose. Keep my phrasing and casual shorthand.
+
+**Before (my draft):**
+> tbh the eval harness is kinda janky but it works, and it caught 2 regressions last week so im not touching it
+
+**Bad edit:**
+> While the evaluation harness is somewhat unrefined, it has proven effective, catching two regressions last week.
+
+**Good edit:**
+> tbh the eval harness is kinda janky but it works, and it caught 2 regressions last week so I'm not touching it
+
+## I. X and short-form
+
+These apply to posts and replies on X and similar short-form writing.
+
+### 36. Over-polished replies
+
+**Watch for:** a reply that reads like edited prose: perfect punctuation, balanced clauses, formal word choice
+
+**Problem:** Keep replies rugged. Minor imperfections and everyday phrasing beat over-refined polish in replies.
+
+**Before:**
+> This is an excellent point. Evaluation infrastructure is frequently underinvested in, and it tends to compound over time.
+
+**After:**
+> yeah evals are the thing everyone skips and then regrets 6 months later
+
+### 37. A question tacked on the end
+
+**Watch for:** a standalone post that ends with a question into the ether ("What do you think?", "Am I wrong?", "Curious how others handle this?")
+
+**Problem:** Let the stance drive replies, not a tacked-on question. Don't end standalone posts with questions into the ether, and only use a question when it fits naturally. The underlying claim needs to be sharp or provocative enough that people feel pulled to respond, never a bland summary.
+
+**Before:**
+> AI is changing how teams write software in a lot of ways. Curious how others are thinking about this?
+
+**After:**
+> Most teams using AI for code are now bottlenecked on review, and almost none of them have changed how they review.
+
+### 38. Linking my essays in replies
+
+**Watch for:** a link to one of my essays or posts inside a reply
+
+**Problem:** Never link my essays in replies. It comes off as spammy and automated. Make the point in the reply itself.
+
+**Before:**
+> Good point, I wrote about exactly this here: chriswillsflannery.com/post/...
+
+**After:**
+> Good point, the part people miss is that review doesn't get cheaper when generation does.
