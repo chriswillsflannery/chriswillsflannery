@@ -37,6 +37,60 @@ export const Painting = ({
   </figure>
 );
 
+export const Video = ({
+  id,
+  title,
+  caption,
+}: {
+  id: string;
+  title: string;
+  caption: string;
+}) => (
+  <figure className="my-8">
+    <div className="relative w-full" style={{ aspectRatio: "16 / 9" }}>
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${id}`}
+        title={title}
+        className="absolute inset-0 h-full w-full"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowFullScreen
+        loading="lazy"
+        referrerPolicy="strict-origin-when-cross-origin"
+      />
+    </div>
+    <figcaption className="mt-2 text-center text-sm text-neutral-500">
+      <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer">
+        {caption}
+      </a>
+    </figcaption>
+  </figure>
+);
+
+export const Quote = ({
+  children,
+  cite,
+  href,
+}: {
+  children: React.ReactNode;
+  cite?: string;
+  href?: string;
+}) => (
+  <figure className="my-6 border-l-2 border-neutral-600 pl-5">
+    <blockquote className="italic text-neutral-200">{children}</blockquote>
+    {cite && (
+      <figcaption className="mt-2 text-sm text-neutral-500">
+        {href ? (
+          <a href={href} target="_blank" rel="noopener noreferrer">
+            {cite}
+          </a>
+        ) : (
+          cite
+        )}
+      </figcaption>
+    )}
+  </figure>
+);
+
 export const Card = ({
   title,
   subtitle,

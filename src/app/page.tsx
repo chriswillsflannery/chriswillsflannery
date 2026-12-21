@@ -100,6 +100,10 @@ const Home = () => {
               label: "Non-technical",
               content: (
                 <ul className="list-disc pl-5 space-y-2">
+                  <ListItem href="./post/whereIsYourGod">
+                    <span className="text-gray-500">Dec 20, 2026:</span>{" "}
+                    Where is your <span className="text-yellow-200">God</span>?
+                  </ListItem>
                   <ListItem href="./post/willHumanEducationBecomeALuxuryGood">
                     <span className="text-gray-500">Dec 9, 2026:</span>{" "}
                     Will Human Education Become a <span className="text-yellow-200">Luxury</span> Good?
