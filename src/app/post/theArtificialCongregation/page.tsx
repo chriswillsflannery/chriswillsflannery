@@ -200,6 +200,9 @@ export default function TheArtificialCongregation() {
           <p>
             {`As far as the actual Python is concerned, once I've established with a reasonable degree of confidence that it does what I need it to do, that I can maintain it, and that it isn't going to do something chaotic or stupid under circumstances I hadn't accounted for, then I'm perfectly content to have a machine write it for me.`}
           </p>
+          <p>
+            {`To the guy interested in writing artisanal code snippets by hand, I'm that guy in the Lincoln Tunnel.`}
+          </p>
           <Painting
             src="/theArtificialCongregation/hamilton-apollo-code.jpg"
             width={1280}
