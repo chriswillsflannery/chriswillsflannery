@@ -7,6 +7,14 @@ const HomeEsp = () => {
 
       <ul className="list-disc pl-5 space-y-2">
         <ListItem
+          href="./post-esp/theArtificialCongregation"
+          title="La Congregación Artificial"
+        />
+        <ListItem
+          href="./post-esp/whereIsYourGod"
+          title="¿Dónde está tu Dios?"
+        />
+        <ListItem
           href="./post-esp/churchShapedHole"
           title="Un Hueco con Forma de Iglesia"
         />
