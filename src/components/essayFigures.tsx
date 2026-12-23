@@ -41,15 +41,17 @@ export const Video = ({
   id,
   title,
   caption,
+  start,
 }: {
   id: string;
   title: string;
   caption: string;
+  start?: number;
 }) => (
   <figure className="my-8">
     <div className="relative w-full" style={{ aspectRatio: "16 / 9" }}>
       <iframe
-        src={`https://www.youtube-nocookie.com/embed/${id}`}
+        src={`https://www.youtube-nocookie.com/embed/${id}${start ? `?start=${start}` : ""}`}
         title={title}
         className="absolute inset-0 h-full w-full"
         allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -59,7 +61,7 @@ export const Video = ({
       />
     </div>
     <figcaption className="mt-2 text-center text-sm text-neutral-500">
-      <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer">
+      <a href={`https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}`} target="_blank" rel="noopener noreferrer">
         {caption}
       </a>
     </figcaption>
