@@ -145,6 +145,24 @@ Rules 29 and 30 come from [hardikpandya/stop-slop](https://github.com/hardikpand
 **Good edit:**
 > tbh the eval harness is kinda janky but it works, and it caught 2 regressions last week so I'm not touching it
 
+### 39. "Fairly", "considerable" and "I suspect that"
+
+**Watch for:** fairly, considerable, considerably, I suspect that
+
+**Problem:** Don't overuse the word fairly, as in "I gave it a fairly detailed account." Don't overuse the word considerable, as in "a considerable amount of time." And don't overuse the phrase "I suspect that." Once in a piece is fine. When they pile up, cut the word if the sentence works without it, or swap in a plainer word.
+
+**Before:**
+> Christian theology itself supplies a fairly conspicuous counterexample. If 999 out of 1,000 people got the story from me, you can save yourself a considerable amount of time by interviewing me.
+
+**After:**
+> Christian theology itself supplies a conspicuous counterexample. If 999 out of 1,000 people got the story from me, you can save yourself a lot of time by interviewing me.
+
+**Before:**
+> I suspect that most teams never read their eval results.
+
+**After:**
+> Most teams never read their eval results.
+
 ## I. X and short-form
 
 These apply to posts and replies on X and similar short-form writing.
